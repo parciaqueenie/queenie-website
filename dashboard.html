@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+
+<div style="text-align:center;color:white;margin-top:20px">
+    <h2>Reviewer Vault</h2>
+    <p>Store your notes, images, and study reviewers in one place</p>
+</div>
+
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h2>MY WEBSITE</h2>
+        <button onclick="logout()">Logout</button>
+    </header>
+
+    <!-- ADD / EDIT FORM -->
+    <div class="form">
+        <input id="title" placeholder="Project Title">
+
+        <textarea id="desc" placeholder="Write notes / reviewer (each line = bullet)"></textarea>
+
+        <input type="file" id="image">
+
+        <input type="hidden" id="editIndex">
+
+        <button onclick="saveProject()">Save Project</button>
+    </div>
+
+    <hr>
+
+    <!-- PROJECT LIST -->
+    <div id="projectList" class="grid"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
